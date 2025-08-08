@@ -1,50 +1,30 @@
-# Welcome to your Expo app 👋
+# 📋 To-Do List Mobile Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📌 Project Overview
+This is a cross-platform To-Do List mobile application built using **React Native with Expo**.  
+The app allows users to manage daily tasks with full **CRUD** (Create, Read, Update, Delete) functionality,  
+stored locally using **AsyncStorage** for persistence.
 
-## Get started
+## 🚀 Features
+- ➕ **Add Task** — Create tasks with a title and optional description.
+- 📜 **View Tasks** — Display all saved tasks with timestamps.
+- ✏️ **Edit Task** — Modify the title and description of an existing task.
+- 🗑 **Delete Task** — Remove a task with confirmation.
+- ✅ **Mark as Done** — Toggle completion status with a checkbox.
+- 🔍 **Search** — Filter tasks by title in real-time.
 
-1. Install dependencies
+## 🛠 Tools & Technologies
+- **React Native with Expo**
+- **TypeScript**
+- **AsyncStorage** (Persistent Local Storage)
+- **React Native Safe Area Context**
+- **Expo Vector Icons**
+- **Expo Checkbox**
 
+## 📷 Screenshot
+![App Screenshot](./todo-app-iphone.png)
+
+## 📦 Installation
+1. **Clone the repository**:
    ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   git clone https://github.com/maheshkmp/todo-app-react-expo.git
